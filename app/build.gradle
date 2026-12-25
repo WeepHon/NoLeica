@@ -1,0 +1,7 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'dev.local.noleica.modern'
+    compileSdk 34
+    defaultConfig { applicationId 'dev.local.noleica.modern'; minSdk 34; targetSdk 34; versionCode 6; versionName '2.4.0' }
+}
+dependencies { compileOnly 'io.github.libxposed:api:102.0.0'; compileOnly files('libs/service.jar','libs/interface.jar') }
